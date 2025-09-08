@@ -1,0 +1,83 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: beige;
+    font-family: "Karla", sans-serif;
+}
+.upper{
+    background-color: white;
+    padding: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+}
+h2{
+    color: hsl(179, 62%, 43%);
+    margin-bottom: 20px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px auto;
+    border-radius: 10px;
+    }
+.main {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    
+}
+.details {
+    background-color: hsl(179, 62%, 43%);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-bottom-left-radius: 10px;
+}
+.benefits {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(179, 62%, 47%);
+    padding: 30px;
+    border-bottom-right-radius: 10px;
+    
+}
+.upper, p{
+    padding-bottom: 20px;
+}
+.two{
+    color: hsl(71, 73%, 54%);
+    margin-bottom: 20px;
+}
+button {
+    background-color: hsl(71, 73%, 54%);
+    padding: 10px;
+    margin-top: 40px;
+    color: white;
+    border-radius: 5px;
+    border: 0;
+}
+.per{
+    opacity: 50%;
+    padding-top: 5px;
+}
+.why {
+    opacity: 60%;
+    margin-top: 5px;
+}
+.details, h3{
+    padding-bottom: 10px;
+    
+}
+.details, p{
+    display: inline-flex;
+}
+.dolls{
+    font-size: 30px;
+}
